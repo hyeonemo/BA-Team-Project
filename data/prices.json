@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-01",
+ "asof": "2026-12-02",
  "items": {
   "아토베리어365 크림": {
    "ok": true,
@@ -10,10 +10,10 @@
    "sellers": [
     {
      "shop": "11번가",
-     "price": 15290,
+     "price": 15390,
      "ship_text": "무료배송",
      "ship": 0,
-     "total": 15290,
+     "total": 15390,
      "ship_known": true,
      "card": "",
      "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":true, \"quickDeliveryText \": \"평일 18:00까지 주문 시 \"}, \"reward \":[], \"type \": \"lowest \", \"bridgePageLink \": \"https://www.e"
@@ -230,13 +230,13 @@
    "sellers": [
     {
      "shop": "롯데ON",
-     "price": 22100,
+     "price": 21220,
      "ship_text": "무료배송",
      "ship": 0,
-     "total": 22100,
+     "total": 21220,
      "ship_known": true,
      "card": "롯데카드",
-     "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":false, \"quickDeliveryText \": \" \"}, \"reward \":[], \"cardInfo \":{ \"cardNameText \": \"롯데카드 \", \"cardPrice \":22100}, \"bridg"
+     "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":false, \"quickDeliveryText \": \" \"}, \"reward \":[], \"cardInfo \":{ \"cardNameText \": \"롯데카드 \", \"cardPrice \":21220}, \"bridg"
     },
     {
      "shop": "11번가",
@@ -259,17 +259,17 @@
      "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":false, \"quickDeliveryText \": \" \"}, \"reward \":[], \"bridgePageLink \": \"https://www.enuri.com/move/Redirect.jsp?cmd=mov"
     },
     {
-     "shop": "G마켓",
-     "price": 21780,
-     "ship_text": "2,500원",
-     "ship": 2500,
-     "total": 24280,
+     "shop": "옥션",
+     "price": 21080,
+     "ship_text": "3,000원",
+     "ship": 3000,
+     "total": 24080,
      "ship_known": true,
      "card": "",
      "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":false, \"quickDeliveryText \": \" \"}, \"reward \":[], \"type \": \"lowest \", \"bridgePageLink \": \"https://www.enuri.com/move/"
     },
     {
-     "shop": "옥션",
+     "shop": "G마켓",
      "price": 21780,
      "ship_text": "2,500원",
      "ship": 2500,
@@ -340,13 +340,13 @@
    "sellers": [
     {
      "shop": "롯데ON",
-     "price": 30140,
+     "price": 28930,
      "ship_text": "무료배송",
      "ship": 0,
-     "total": 30140,
+     "total": 28930,
      "ship_known": true,
      "card": "롯데카드",
-     "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":false, \"quickDeliveryText \": \" \"}, \"reward \":[], \"cardInfo \":{ \"cardNameText \": \"롯데카드 \", \"cardPrice \":30140}, \"bridg"
+     "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":false, \"quickDeliveryText \": \" \"}, \"reward \":[], \"type \": \"cardLowest \", \"cardInfo \":{ \"cardNameText \": \"롯데카드 \", \"ca"
     },
     {
      "shop": "신세계라이브쇼핑",
@@ -370,10 +370,10 @@
     },
     {
      "shop": "롯데ON",
-     "price": 31120,
+     "price": 31100,
      "ship_text": "무료배송",
      "ship": 0,
-     "total": 31120,
+     "total": 31100,
      "ship_known": true,
      "card": "",
      "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":false, \"quickDeliveryText \": \" \"}, \"reward \":[], \"bridgePageLink \": \"https://www.enuri.com/move/Redirect.jsp?cmd=mov"
@@ -389,7 +389,7 @@
      "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":false, \"quickDeliveryText \": \" \"}, \"reward \":[], \"bridgePageLink \": \"https://www.enuri.com/move/Redirect.jsp?cmd=mov"
     },
     {
-     "shop": "이마트몰",
+     "shop": "SSG.COM",
      "price": 31540,
      "ship_text": "무료배송",
      "ship": 0,
@@ -399,7 +399,7 @@
      "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":false, \"quickDeliveryText \": \" \"}, \"reward \":[], \"bridgePageLink \": \"https://www.enuri.com/move/Redirect.jsp?cmd=mov"
     },
     {
-     "shop": "SSG.COM",
+     "shop": "이마트몰",
      "price": 31540,
      "ship_text": "무료배송",
      "ship": 0,
@@ -419,7 +419,7 @@
      "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":false, \"quickDeliveryText \": \" \"}, \"reward \":[], \"bridgePageLink \": \"https://www.enuri.com/move/Redirect.jsp?cmd=mov"
     },
     {
-     "shop": "G마켓",
+     "shop": "옥션",
      "price": 29700,
      "ship_text": "2,500원",
      "ship": 2500,
@@ -429,7 +429,7 @@
      "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":false, \"quickDeliveryText \": \" \"}, \"reward \":[], \"type \": \"lowest \", \"bridgePageLink \": \"https://www.enuri.com/move/"
     },
     {
-     "shop": "옥션",
+     "shop": "G마켓",
      "price": 29700,
      "ship_text": "2,500원",
      "ship": 2500,
