@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-12",
+ "asof": "2026-12-13",
  "items": {
   "아토베리어365 크림": {
    "ok": true,
@@ -139,21 +139,21 @@
      "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":true, \"quickDeliveryText \": \"평일 14:00까지 주문 시 \"}, \"reward \":[], \"bridgePageLink \": \"https://www.enuri.com/move/Redire"
     },
     {
+     "shop": "옥션",
+     "price": 17520,
+     "ship_text": "3,500원",
+     "ship": 3500,
+     "total": 21020,
+     "ship_known": true,
+     "card": "",
+     "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":true, \"quickDeliveryText \": \"평일 11:00까지 주문 시 \"}, \"reward \":[], \"type \": \"lowest \", \"bridgePageLink \": \"https://www.e"
+    },
+    {
      "shop": "G마켓",
      "price": 18200,
      "ship_text": "3,000원",
      "ship": 3000,
      "total": 21200,
-     "ship_known": true,
-     "card": "",
-     "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":false, \"quickDeliveryText \": \" \"}, \"reward \":[], \"type \": \"lowest \", \"bridgePageLink \": \"https://www.enuri.com/move/"
-    },
-    {
-     "shop": "옥션",
-     "price": 18620,
-     "ship_text": "3,000원",
-     "ship": 3000,
-     "total": 21620,
      "ship_known": true,
      "card": "",
      "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":false, \"quickDeliveryText \": \" \"}, \"reward \":[], \"bridgePageLink \": \"https://www.enuri.com/move/Redirect.jsp?cmd=mov"
@@ -379,7 +379,7 @@
      "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":false, \"quickDeliveryText \": \" \"}, \"reward \":[], \"bridgePageLink \": \"https://www.enuri.com/move/Redirect.jsp?cmd=mov"
     },
     {
-     "shop": "옥션",
+     "shop": "G마켓",
      "price": 32400,
      "ship_text": "무료배송",
      "ship": 0,
@@ -389,7 +389,7 @@
      "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":false, \"quickDeliveryText \": \" \"}, \"reward \":[], \"bridgePageLink \": \"https://www.enuri.com/move/Redirect.jsp?cmd=mov"
     },
     {
-     "shop": "G마켓",
+     "shop": "옥션",
      "price": 32400,
      "ship_text": "무료배송",
      "ship": 0,
