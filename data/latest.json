@@ -1,31 +1,31 @@
 {
- "asof": "2026-12-14",
+ "asof": "2026-12-15",
  "threshold": 1.0,
- "market_common_z": -0.41,
+ "market_common_z": -0.03,
  "products": {
   "아토베리어365 크림": {
    "mode": "score",
-   "score": -0.357,
-   "ratio": -1.04,
+   "score": -0.421,
+   "ratio": -1.23,
    "status": "알림 없음",
    "contrib": {
     "장벽크림": {
-     "z_adj": -0.78,
+     "z_adj": -0.81,
      "weight": 0.26,
-     "part": -0.202
+     "part": -0.21
     },
     "세라마이드": {
-     "z_adj": -0.77,
+     "z_adj": -1.05,
      "weight": 0.2,
-     "part": -0.155
+     "part": -0.211
     }
    },
-   "own_z": -2.43,
-   "score_ratio": -1.04,
-   "own_ratio": -2.43,
+   "own_z": -2.45,
+   "score_ratio": -1.23,
+   "own_ratio": -2.45,
    "trigger": null,
-   "ing_ratio": -0.73,
-   "cat_ratio": -0.8,
+   "ing_ratio": -0.99,
+   "cat_ratio": -0.83,
    "layers": {
     "ing": [
      "세라마이드"
@@ -42,44 +42,44 @@
     "items": [
      {
       "name": "제로이드 인텐시브",
-      "z": -0.37,
-      "pct": -12
+      "z": -0.29,
+      "pct": -10
      },
      {
       "name": "피지오겔 DMT",
-      "z": -0.97,
-      "pct": -30
+      "z": -0.93,
+      "pct": -29
      },
      {
       "name": "리얼베리어 크림",
-      "z": -2.36,
-      "pct": -47
+      "z": -2.83,
+      "pct": -54
      }
     ],
-    "median_z": -0.97,
-    "our_z": -2.43,
+    "median_z": -0.93,
+    "our_z": -2.45,
     "hot": [],
     "verdict": "경쟁·우리 모두 큰 변화 없음"
    }
   },
   "에이시카365": {
    "mode": "score",
-   "score": -0.177,
-   "ratio": 0.3,
+   "score": -0.306,
+   "ratio": 0.41,
    "status": "알림 없음",
    "contrib": {
     "시카": {
-     "z_adj": -0.54,
+     "z_adj": -0.93,
      "weight": 0.33,
-     "part": -0.177
+     "part": -0.306
     }
    },
-   "own_z": 0.3,
-   "score_ratio": -0.72,
-   "own_ratio": 0.3,
+   "own_z": 0.41,
+   "score_ratio": -1.17,
+   "own_ratio": 0.41,
    "trigger": null,
-   "ing_ratio": -0.72,
-   "cat_ratio": 0.48,
+   "ing_ratio": -1.17,
+   "cat_ratio": 0.3,
    "layers": {
     "ing": [
      "시카"
@@ -96,49 +96,49 @@
     "items": [
      {
       "name": "브링그린 티트리 시카",
-      "z": -2.23,
+      "z": -2.15,
       "pct": -41
      },
      {
       "name": "바이오더마 시카비오",
-      "z": -1.71,
-      "pct": -29
+      "z": -2.14,
+      "pct": -35
      },
      {
       "name": "메디힐 마데카소사이드",
-      "z": -0.28,
-      "pct": -9
+      "z": 0.08,
+      "pct": -2
      }
     ],
-    "median_z": -1.71,
-    "our_z": 0.3,
+    "median_z": -2.14,
+    "our_z": 0.41,
     "hot": [],
     "verdict": "경쟁·우리 모두 큰 변화 없음"
    }
   },
   "테라크네365": {
    "mode": "score",
-   "score": -0.154,
-   "ratio": -0.31,
+   "score": -0.326,
+   "ratio": -0.23,
    "status": "알림 없음",
    "contrib": {
     "시카": {
-     "z_adj": -0.54,
+     "z_adj": -0.93,
      "weight": 0.24,
-     "part": -0.129
+     "part": -0.223
     },
     "나이아신아마이드": {
-     "z_adj": -0.12,
+     "z_adj": -0.49,
      "weight": 0.21,
-     "part": -0.026
+     "part": -0.103
     }
    },
-   "own_z": -0.31,
-   "score_ratio": -0.54,
-   "own_ratio": -0.31,
+   "own_z": -0.23,
+   "score_ratio": -1.06,
+   "own_ratio": -0.23,
    "trigger": null,
-   "ing_ratio": -0.52,
-   "cat_ratio": 0.95,
+   "ing_ratio": -1.03,
+   "cat_ratio": 0.48,
    "layers": {
     "ing": [
      "시카",
@@ -156,46 +156,44 @@
     "items": [
      {
       "name": "제로이드 핌프로브",
-      "z": 4.96,
-      "pct": 160
+      "z": 0.88,
+      "pct": 23
      },
      {
       "name": "파티온 노스카나인",
-      "z": -0.65,
-      "pct": -13
+      "z": -0.4,
+      "pct": -9
      },
      {
       "name": "넘버즈인 1번",
-      "z": -0.44,
-      "pct": -15
+      "z": 0.03,
+      "pct": -5
      }
     ],
-    "median_z": -0.44,
-    "our_z": -0.31,
-    "hot": [
-     "제로이드 핌프로브"
-    ],
+    "median_z": 0.03,
+    "our_z": -0.23,
+    "hot": [],
     "verdict": "경쟁·우리 모두 큰 변화 없음"
    }
   },
   "리제덤365(PDRN 캡슐크림)": {
    "mode": "score",
-   "score": -0.178,
-   "ratio": -0.12,
+   "score": -0.242,
+   "ratio": 0.2,
    "status": "알림 없음",
    "contrib": {
     "세라마이드": {
-     "z_adj": -0.77,
+     "z_adj": -1.05,
      "weight": 0.23,
-     "part": -0.178
+     "part": -0.242
     }
    },
-   "own_z": -0.12,
-   "score_ratio": -0.73,
-   "own_ratio": -0.12,
+   "own_z": 0.2,
+   "score_ratio": -0.99,
+   "own_ratio": 0.2,
    "trigger": null,
-   "ing_ratio": 0.95,
-   "cat_ratio": -0.13,
+   "ing_ratio": 0.37,
+   "cat_ratio": -0.21,
    "layers": {
     "ing": [
      "PDRN",
@@ -213,29 +211,29 @@
     "items": [
      {
       "name": "메디큐브 PDRN",
-      "z": -0.9,
-      "pct": -21
+      "z": -0.81,
+      "pct": -19
      },
      {
       "name": "아누아 PDRN",
-      "z": -0.28,
-      "pct": -16
+      "z": -0.32,
+      "pct": -17
      },
      {
       "name": "리쥬란 힐러",
-      "z": -1.23,
+      "z": -1.22,
       "pct": -15
      }
     ],
-    "median_z": -0.9,
-    "our_z": -0.12,
+    "median_z": -0.81,
+    "our_z": 0.2,
     "hot": [],
     "verdict": "경쟁·우리 모두 큰 변화 없음"
    }
   }
  },
  "reference": {
-  "에스트라": -2.79,
-  "아토베리어": -2.45
+  "에스트라": -2.87,
+  "아토베리어": -2.42
  }
 }
