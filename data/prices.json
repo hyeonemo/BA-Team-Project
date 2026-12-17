@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-16",
+ "asof": "2026-12-17",
  "items": {
   "아토베리어365 크림": {
    "ok": true,
@@ -10,10 +10,10 @@
    "sellers": [
     {
      "shop": "11번가",
-     "price": 16740,
+     "price": 16700,
      "ship_text": "무료배송",
      "ship": 0,
-     "total": 16740,
+     "total": 16700,
      "ship_known": true,
      "card": "",
      "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":true, \"quickDeliveryText \": \"평일 17:00까지 주문 시 \"}, \"reward \":[], \"type \": \"lowest \", \"bridgePageLink \": \"https://www.e"
@@ -59,6 +59,16 @@
      "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":true, \"quickDeliveryText \": \"평일 14:00까지 주문 시 \"}, \"reward \":[], \"bridgePageLink \": \"https://www.enuri.com/move/Redire"
     },
     {
+     "shop": "신세계몰",
+     "price": 22000,
+     "ship_text": "무료배송",
+     "ship": 0,
+     "total": 22000,
+     "ship_known": true,
+     "card": "",
+     "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":false, \"quickDeliveryText \": \" \"}, \"reward \":[], \"bridgePageLink \": \"https://www.enuri.com/move/Redirect.jsp?cmd=mov"
+    },
+    {
      "shop": "SSG.COM",
      "price": 22000,
      "ship_text": "무료배송",
@@ -70,16 +80,6 @@
     },
     {
      "shop": "이마트몰",
-     "price": 22000,
-     "ship_text": "무료배송",
-     "ship": 0,
-     "total": 22000,
-     "ship_known": true,
-     "card": "",
-     "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":false, \"quickDeliveryText \": \" \"}, \"reward \":[], \"bridgePageLink \": \"https://www.enuri.com/move/Redirect.jsp?cmd=mov"
-    },
-    {
-     "shop": "신세계몰",
      "price": 22000,
      "ship_text": "무료배송",
      "ship": 0,
@@ -199,7 +199,7 @@
      "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":false, \"quickDeliveryText \": \" \"}, \"reward \":[], \"bridgePageLink \": \"https://www.enuri.com/move/Redirect.jsp?cmd=mov"
     },
     {
-     "shop": "SSG.COM",
+     "shop": "CJ온스타일",
      "price": 22800,
      "ship_text": "2,500원",
      "ship": 2500,
@@ -209,7 +209,7 @@
      "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":false, \"quickDeliveryText \": \" \"}, \"reward \":[], \"bridgePageLink \": \"https://www.enuri.com/move/Redirect.jsp?cmd=mov"
     },
     {
-     "shop": "CJ온스타일",
+     "shop": "SSG.COM",
      "price": 22800,
      "ship_text": "2,500원",
      "ship": 2500,
@@ -240,20 +240,20 @@
     },
     {
      "shop": "옥션",
-     "price": 21260,
+     "price": 20580,
      "ship_text": "무료배송",
      "ship": 0,
-     "total": 21260,
+     "total": 20580,
      "ship_known": true,
      "card": "",
      "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":false, \"quickDeliveryText \": \" \"}, \"reward \":[], \"bridgePageLink \": \"https://www.enuri.com/move/Redirect.jsp?cmd=mov"
     },
     {
      "shop": "롯데ON",
-     "price": 22260,
+     "price": 21240,
      "ship_text": "무료배송",
      "ship": 0,
-     "total": 22260,
+     "total": 21240,
      "ship_known": true,
      "card": "",
      "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":false, \"quickDeliveryText \": \" \"}, \"reward \":[], \"bridgePageLink \": \"https://www.enuri.com/move/Redirect.jsp?cmd=mov"
@@ -429,7 +429,7 @@
      "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":false, \"quickDeliveryText \": \" \"}, \"reward \":[], \"bridgePageLink \": \"https://www.enuri.com/move/Redirect.jsp?cmd=mov"
     },
     {
-     "shop": "신세계몰",
+     "shop": "이마트몰",
      "price": 36000,
      "ship_text": "무료배송",
      "ship": 0,
