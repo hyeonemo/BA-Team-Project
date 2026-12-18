@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-17",
+ "asof": "2026-12-18",
  "items": {
   "아토베리어365 크림": {
    "ok": true,
@@ -10,10 +10,10 @@
    "sellers": [
     {
      "shop": "11번가",
-     "price": 16700,
+     "price": 16740,
      "ship_text": "무료배송",
      "ship": 0,
-     "total": 16700,
+     "total": 16740,
      "ship_known": true,
      "card": "",
      "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":true, \"quickDeliveryText \": \"평일 17:00까지 주문 시 \"}, \"reward \":[], \"type \": \"lowest \", \"bridgePageLink \": \"https://www.e"
@@ -59,7 +59,7 @@
      "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":true, \"quickDeliveryText \": \"평일 14:00까지 주문 시 \"}, \"reward \":[], \"bridgePageLink \": \"https://www.enuri.com/move/Redire"
     },
     {
-     "shop": "신세계몰",
+     "shop": "이마트몰",
      "price": 22000,
      "ship_text": "무료배송",
      "ship": 0,
@@ -79,7 +79,7 @@
      "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":false, \"quickDeliveryText \": \" \"}, \"reward \":[], \"bridgePageLink \": \"https://www.enuri.com/move/Redirect.jsp?cmd=mov"
     },
     {
-     "shop": "이마트몰",
+     "shop": "신세계몰",
      "price": 22000,
      "ship_text": "무료배송",
      "ship": 0,
@@ -199,7 +199,7 @@
      "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":false, \"quickDeliveryText \": \" \"}, \"reward \":[], \"bridgePageLink \": \"https://www.enuri.com/move/Redirect.jsp?cmd=mov"
     },
     {
-     "shop": "CJ온스타일",
+     "shop": "SSG.COM",
      "price": 22800,
      "ship_text": "2,500원",
      "ship": 2500,
@@ -209,7 +209,7 @@
      "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":false, \"quickDeliveryText \": \" \"}, \"reward \":[], \"bridgePageLink \": \"https://www.enuri.com/move/Redirect.jsp?cmd=mov"
     },
     {
-     "shop": "SSG.COM",
+     "shop": "CJ온스타일",
      "price": 22800,
      "ship_text": "2,500원",
      "ship": 2500,
@@ -229,34 +229,14 @@
    "n_sellers": 10,
    "sellers": [
     {
-     "shop": "G마켓",
-     "price": 19800,
+     "shop": "옥션",
+     "price": 22270,
      "ship_text": "무료배송",
      "ship": 0,
-     "total": 19800,
+     "total": 22270,
      "ship_known": true,
      "card": "",
      "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":false, \"quickDeliveryText \": \" \"}, \"reward \":[], \"type \": \"lowest \", \"bridgePageLink \": \"https://www.enuri.com/move/"
-    },
-    {
-     "shop": "옥션",
-     "price": 20580,
-     "ship_text": "무료배송",
-     "ship": 0,
-     "total": 20580,
-     "ship_known": true,
-     "card": "",
-     "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":false, \"quickDeliveryText \": \" \"}, \"reward \":[], \"bridgePageLink \": \"https://www.enuri.com/move/Redirect.jsp?cmd=mov"
-    },
-    {
-     "shop": "롯데ON",
-     "price": 21240,
-     "ship_text": "무료배송",
-     "ship": 0,
-     "total": 21240,
-     "ship_known": true,
-     "card": "",
-     "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":false, \"quickDeliveryText \": \" \"}, \"reward \":[], \"bridgePageLink \": \"https://www.enuri.com/move/Redirect.jsp?cmd=mov"
     },
     {
      "shop": "11번가",
@@ -297,6 +277,26 @@
      "ship_known": true,
      "card": "G마켓삼성카드",
      "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":false, \"quickDeliveryText \": \" \"}, \"reward \":[], \"cardInfo \":{ \"cardNameText \": \"G마켓삼성카드 \", \"cardPrice \":22700}, \"br"
+    },
+    {
+     "shop": "G마켓",
+     "price": 22850,
+     "ship_text": "3,000원",
+     "ship": 3000,
+     "total": 25850,
+     "ship_known": true,
+     "card": "",
+     "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":false, \"quickDeliveryText \": \" \"}, \"reward \":[], \"bridgePageLink \": \"https://www.enuri.com/move/Redirect.jsp?cmd=mov"
+    },
+    {
+     "shop": "롯데ON",
+     "price": 23310,
+     "ship_text": "3,000원",
+     "ship": 3000,
+     "total": 26310,
+     "ship_known": true,
+     "card": "",
+     "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":false, \"quickDeliveryText \": \" \"}, \"reward \":[], \"bridgePageLink \": \"https://www.enuri.com/move/Redirect.jsp?cmd=mov"
     },
     {
      "shop": "써니플로우",
